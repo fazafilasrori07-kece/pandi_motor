@@ -1,0 +1,53 @@
+ERROR - 2026-05-21 15:50:39 --> Error connecting to the database: mysqli_sql_exception: Access denied for user ''@'localhost' (using password: NO) in D:\laragon\www\pandi_motor\system\Database\MySQLi\Connection.php:201
+Stack trace:
+#0 D:\laragon\www\pandi_motor\system\Database\MySQLi\Connection.php(201): mysqli->real_connect('localhost', '', Object(SensitiveParameterValue), '', 3306, '', 0)
+#1 D:\laragon\www\pandi_motor\system\Database\BaseConnection.php(555): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#2 D:\laragon\www\pandi_motor\system\Database\BaseConnection.php(795): CodeIgniter\Database\BaseConnection->initialize()
+#3 D:\laragon\www\pandi_motor\system\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `us...', Array, false)
+#4 D:\laragon\www\pandi_motor\system\Model.php(355): CodeIgniter\Database\BaseBuilder->insert()
+#5 D:\laragon\www\pandi_motor\system\BaseModel.php(899): CodeIgniter\Model->doInsert(Array)
+#6 D:\laragon\www\pandi_motor\system\Model.php(668): CodeIgniter\BaseModel->insert(Array, false)
+#7 D:\laragon\www\pandi_motor\system\BaseModel.php(752): CodeIgniter\Model->insert(Array, false)
+#8 D:\laragon\www\pandi_motor\app\Controllers\Auth.php(44): CodeIgniter\BaseModel->save(Array)
+#9 D:\laragon\www\pandi_motor\system\CodeIgniter.php(951): App\Controllers\Auth->registerPost()
+#10 D:\laragon\www\pandi_motor\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Auth))
+#11 D:\laragon\www\pandi_motor\system\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#12 D:\laragon\www\pandi_motor\system\Boot.php(417): CodeIgniter\CodeIgniter->run()
+#13 D:\laragon\www\pandi_motor\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#14 D:\laragon\www\pandi_motor\public\index.php(61): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#15 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: Access denied for user ''@'localhost' (using password: NO) in D:\laragon\www\pandi_motor\system\Database\MySQLi\Connection.php:231
+Stack trace:
+#0 D:\laragon\www\pandi_motor\system\Database\BaseConnection.php(555): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#1 D:\laragon\www\pandi_motor\system\Database\BaseConnection.php(795): CodeIgniter\Database\BaseConnection->initialize()
+#2 D:\laragon\www\pandi_motor\system\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `us...', Array, false)
+#3 D:\laragon\www\pandi_motor\system\Model.php(355): CodeIgniter\Database\BaseBuilder->insert()
+#4 D:\laragon\www\pandi_motor\system\BaseModel.php(899): CodeIgniter\Model->doInsert(Array)
+#5 D:\laragon\www\pandi_motor\system\Model.php(668): CodeIgniter\BaseModel->insert(Array, false)
+#6 D:\laragon\www\pandi_motor\system\BaseModel.php(752): CodeIgniter\Model->insert(Array, false)
+#7 D:\laragon\www\pandi_motor\app\Controllers\Auth.php(44): CodeIgniter\BaseModel->save(Array)
+#8 D:\laragon\www\pandi_motor\system\CodeIgniter.php(951): App\Controllers\Auth->registerPost()
+#9 D:\laragon\www\pandi_motor\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Auth))
+#10 D:\laragon\www\pandi_motor\system\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#11 D:\laragon\www\pandi_motor\system\Boot.php(417): CodeIgniter\CodeIgniter->run()
+#12 D:\laragon\www\pandi_motor\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#13 D:\laragon\www\pandi_motor\public\index.php(61): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#14 {main}
+CRITICAL - 2026-05-21 15:50:39 --> CodeIgniter\Database\Exceptions\DatabaseException: Unable to connect to the database.
+Main connection [MySQLi]: Access denied for user ''@'localhost' (using password: NO)
+[Method: POST, Route: registerPost]
+in SYSTEMPATH\Database\BaseConnection.php on line 606.
+ 1 SYSTEMPATH\Database\BaseConnection.php(795): CodeIgniter\Database\BaseConnection->initialize()
+ 2 SYSTEMPATH\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `users` (`nama`, `no_hp`, `email`, `password`) VALUES (:nama:, :no_hp:, :email:, :password:)', [...], false)
+ 3 SYSTEMPATH\Model.php(355): CodeIgniter\Database\BaseBuilder->insert()
+ 4 SYSTEMPATH\BaseModel.php(899): CodeIgniter\Model->doInsert([...])
+ 5 SYSTEMPATH\Model.php(668): CodeIgniter\BaseModel->insert([...], false)
+ 6 SYSTEMPATH\BaseModel.php(752): CodeIgniter\Model->insert([...], false)
+ 7 APPPATH\Controllers\Auth.php(44): CodeIgniter\BaseModel->save([...])
+ 8 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Auth->registerPost()
+ 9 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Auth))
+10 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+11 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+12 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+13 FCPATH\index.php(61): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
